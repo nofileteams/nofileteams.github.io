@@ -66,6 +66,7 @@
         	if (values[position - 1] === "'") {
         		consoles.value = consoles.value.slice(0, position) + "'" + consoles.value.slice(position);
         	};
+          consoles.setSelectionRange(position, position);
         });
       </script>
   </body>
