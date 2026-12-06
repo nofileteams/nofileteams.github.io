@@ -1,0 +1,149 @@
+<html>
+	<head>
+		<title>JPG to PNG</title>
+		<link rel="icon" href="icon.png">
+		<style>
+			body {
+				background-color: black;
+			}
+			.div1 {
+				position: absolute;
+				left: 0px;
+				top: 0px;
+			}
+			.text {
+				color: cyan;
+				text-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 330px;
+				margin-top: 8px;
+				font-size: 40px;
+			}
+			.texts {
+				color: cyan;
+				text-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 150px;
+				margin-top: -30px;
+				font-size: 24px;
+			}
+			.uploadbox {
+				background-color: black;
+				box-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 30px;
+				width: 800px;
+				height: 360px;
+				border-radius: 3px;
+			}
+			.resultbox {
+				background-color: black;
+				box-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 30px;
+				margin: 30px;
+				width: 800px;
+				height: 360px;
+				border-radius: 3px;
+			}
+			.upload-text {
+				color: cyan;
+				text-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 8px;
+				padding: 18px;
+				font-size: 25px;
+			}
+			.upload-text2 {
+				color: cyan;
+				position: absolute;
+				bottom: 260px;
+				text-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 24px;
+				font-size: 20px;
+			}
+			.upload-text3 {
+				color: cyan;
+				position: absolute;
+				top: 200px;
+				text-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+				margin-left: 24px;
+				font-size: 20px;
+			}
+			.download {
+				background-color: black;
+				color: cyan;
+				border: none;
+				width: 180px;
+				height: 50px;
+				border-radius: 8px;
+				font-size: 30px;
+				margin-left: 25px;
+				margin-top: 35px;
+				transition: 0.3s;
+				transform: scale(1);
+				box-shadow:
+					0 0 5px cyan,
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan;
+			}
+			.download:hover {
+				transition: 0.3s;
+				transform: scale(1.1);
+				box-shadow:
+					0 0 10px cyan,
+					0 0 20px cyan,
+					0 0 30px cyan,
+					0 0 40px cyan;
+			}
+			.download:active {
+				transition: 0.15s;
+				background-color: white;
+			}
+			.inputfile {
+				margin-left: 28px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="div1">
+			<p class="text">JPG to PNG</p>
+			<p class="texts">youtube: https://www.youtube.com/@nofileteams</p>
+			<div class="uploadbox">
+				<p class="upload-text">upload file</p>
+				<p class="upload-text3" id="text2">none</p>
+				<button id="selectbtn" class="download">Select File</button>
+			</div>
+			<div class="resultbox">
+				<p class="upload-text">result file</p>
+				<p class="upload-text2" id="text1">none</p>
+				<button id="downloader" class="download">Download</button>
+			</div>
+		</div>
+		<script src="main.js"></script>
+	</body>
+</html>
